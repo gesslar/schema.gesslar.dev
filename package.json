@@ -12,7 +12,7 @@
     "prebuild": "npm run generate-docs",
     "build": "astro build",
     "preview": "astro preview",
-    "update": "npx npm-check-updates -u && npm install"
+    "update": "npx -y npm-check-updates -u && npm install"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.39.3",
