@@ -26,9 +26,9 @@ export default defineConfig({
         Sidebar: './src/overrides/Sidebar.astro',
       },
       sidebar: [
-        {label: 'BeDoc', autogenerate: {directory: 'bedoc'}},
-        {label: 'Muddler', autogenerate: {directory: 'muddler'}},
-        {label: 'mpackage', autogenerate: {directory: 'mudlet-mpackage'}},
+        {label: 'BeDoc', items: [{autogenerate: {directory: 'bedoc'}}]},
+        {label: 'Muddler', items: [{autogenerate: {directory: 'muddler'}}]},
+        {label: 'mpackage', items: [{autogenerate: {directory: 'mudlet-mpackage'}}]},
       ],
     }),
   ],
